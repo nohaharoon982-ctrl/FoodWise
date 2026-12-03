@@ -1,0 +1,532 @@
+/* FoodWise SaaS UI Styling — Modern Minimal Green, White & Neutral Design */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+    --fw-green-900: #14532D;
+    --fw-green-700: #15803D;
+    --fw-green-600: #16A34A;
+    --fw-green-100: #DCFCE7;
+    --fw-green-50: #F0FDF4;
+    --fw-slate-900: #0F172A;
+    --fw-slate-700: #334155;
+    --fw-slate-500: #64748B;
+    --fw-border: #E2EAE5;
+    --fw-bg: #F7FAF8;
+    --fw-surface: #FFFFFF;
+}
+
+html, body, [class*="css"] {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    color: var(--fw-slate-900);
+}
+
+/* Main workspace container */
+.block-container {
+    padding-top: 1.5rem;
+    padding-bottom: 3rem;
+    padding-left: 2rem;
+    padding-right: 2rem;
+    max-width: 1280px;
+}
+
+/* Subtle clean typography */
+h1, h2, h3, h4 {
+    letter-spacing: -0.02em;
+    color: var(--fw-slate-900);
+}
+
+/* Top Page Header (Minimal SaaS style) */
+.fw-page-header {
+    background: var(--fw-surface);
+    border: 1px solid var(--fw-border);
+    border-radius: 14px;
+    padding: 1.35rem 1.6rem;
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04), 0 6px 16px rgba(20, 83, 45, 0.03);
+    margin-bottom: 1.25rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.fw-page-header-left {
+    max-width: 720px;
+}
+
+.fw-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    font-size: 0.72rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--fw-green-700);
+    background: var(--fw-green-50);
+    border: 1px solid #BBF7D0;
+    padding: 0.2rem 0.65rem;
+    border-radius: 999px;
+    margin-bottom: 0.55rem;
+}
+
+.fw-page-title {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: var(--fw-slate-900);
+    margin: 0 0 0.25rem 0;
+    line-height: 1.25;
+}
+
+.fw-page-subtitle {
+    font-size: 0.92rem;
+    color: var(--fw-slate-500);
+    margin: 0;
+    line-height: 1.5;
+}
+
+.fw-header-meta {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 0.45rem;
+}
+
+.fw-meta-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    background: #F8FAFC;
+    border: 1px solid #E2E8F0;
+    color: var(--fw-slate-700);
+    font-size: 0.8rem;
+    font-weight: 500;
+    padding: 0.35rem 0.75rem;
+    border-radius: 999px;
+    white-space: nowrap;
+}
+
+.fw-role-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    background: var(--fw-green-50);
+    border: 1px solid #BBF7D0;
+    color: var(--fw-green-900);
+    font-size: 0.8rem;
+    font-weight: 600;
+    padding: 0.35rem 0.8rem;
+    border-radius: 999px;
+    white-space: nowrap;
+}
+
+/* SaaS KPI Metric Cards */
+.fw-kpi-card {
+    background: var(--fw-surface);
+    border: 1px solid var(--fw-border);
+    border-radius: 14px;
+    padding: 1.15rem 1.25rem;
+    box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04), 0 4px 12px rgba(20, 83, 45, 0.03);
+    height: 100%;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.fw-kpi-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: var(--fw-green-600);
+}
+
+.fw-kpi-card.warn::before {
+    background: #D97706;
+}
+
+.fw-kpi-card.danger::before {
+    background: #DC2626;
+}
+
+.fw-kpi-card.info::before {
+    background: #0284C7;
+}
+
+.fw-kpi-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 16px rgba(15, 23, 42, 0.07);
+}
+
+.fw-kpi-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.5rem;
+}
+
+.fw-kpi-label {
+    font-size: 0.76rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--fw-slate-500);
+}
+
+.fw-kpi-icon {
+    font-size: 1rem;
+    width: 28px;
+    height: 28px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    background: var(--fw-green-50);
+}
+
+.fw-kpi-card.warn .fw-kpi-icon {
+    background: #FEF3C7;
+}
+
+.fw-kpi-card.danger .fw-kpi-icon {
+    background: #FEE2E2;
+}
+
+.fw-kpi-card.info .fw-kpi-icon {
+    background: #E0F2FE;
+}
+
+.fw-kpi-value {
+    font-size: 1.85rem;
+    font-weight: 700;
+    color: var(--fw-slate-900);
+    line-height: 1.15;
+    margin-bottom: 0.3rem;
+    font-variant-numeric: tabular-nums;
+}
+
+.fw-kpi-sub {
+    font-size: 0.79rem;
+    color: var(--fw-slate-500);
+    line-height: 1.35;
+}
+
+/* Generic SaaS Surface Card */
+.fw-card {
+    background: var(--fw-surface);
+    border: 1px solid var(--fw-border);
+    border-radius: 14px;
+    padding: 1.15rem 1.3rem;
+    box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04), 0 4px 12px rgba(20, 83, 45, 0.03);
+    margin-bottom: 0.85rem;
+}
+
+.fw-section-title {
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: var(--fw-slate-900);
+    margin: 0.25rem 0 0.75rem 0;
+}
+
+/* Donation Card Styling */
+.fw-donation-card {
+    background: var(--fw-surface);
+    border: 1px solid var(--fw-border);
+    border-radius: 14px;
+    padding: 1.15rem 1.25rem;
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+    margin-bottom: 0.75rem;
+}
+
+.fw-donation-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 0.6rem;
+    flex-wrap: wrap;
+    margin-bottom: 0.65rem;
+}
+
+.fw-donation-title {
+    font-size: 1.04rem;
+    font-weight: 600;
+    color: var(--fw-slate-900);
+    margin: 0;
+}
+
+.fw-donation-meta-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.45rem 1rem;
+    font-size: 0.84rem;
+    color: var(--fw-slate-700);
+    margin-bottom: 0.5rem;
+}
+
+.fw-meta-item strong {
+    color: var(--fw-slate-900);
+    font-weight: 600;
+}
+
+/* Contact Information Strip & Call Button */
+.fw-contact-strip {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+    background: #F8FAFC;
+    border: 1px solid #E2E8F0;
+    border-radius: 10px;
+    padding: 0.55rem 0.8rem;
+    margin-top: 0.45rem;
+    margin-bottom: 0.35rem;
+    font-size: 0.84rem;
+    color: var(--fw-slate-700);
+}
+
+.fw-call-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    background: var(--fw-green-700);
+    color: #FFFFFF !important;
+    text-decoration: none !important;
+    font-size: 0.8rem;
+    font-weight: 600;
+    padding: 0.34rem 0.78rem;
+    border-radius: 8px;
+    transition: background-color 0.15s ease;
+    white-space: nowrap;
+}
+
+.fw-call-btn:hover {
+    background: var(--fw-green-900);
+    color: #FFFFFF !important;
+}
+
+/* Status & Source Badges */
+.fw-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.18rem 0.6rem;
+    border-radius: 999px;
+    font-size: 0.73rem;
+    font-weight: 600;
+    letter-spacing: 0.01em;
+    white-space: nowrap;
+}
+
+.fw-badge-available {
+    background: #DCFCE7;
+    color: #166534;
+}
+
+.fw-badge-claimed {
+    background: #DBEAFE;
+    color: #1E40AF;
+}
+
+.fw-badge-completed {
+    background: #E0F2FE;
+    color: #075985;
+}
+
+.fw-badge-expired {
+    background: #FEE2E2;
+    color: #991B1B;
+}
+
+.fw-badge-demo {
+    background: #FEF3C7;
+    color: #92400E;
+}
+
+.fw-badge-real {
+    background: #ECFDF5;
+    color: #065F46;
+}
+
+/* Subtle Notices */
+.fw-safety-notice {
+    background: #FFFDF7;
+    border: 1px solid #FDE68A;
+    border-left: 4px solid #D97706;
+    border-radius: 12px;
+    padding: 0.85rem 1.1rem;
+    color: #78350F;
+    font-size: 0.85rem;
+    line-height: 1.5;
+    margin: 0.75rem 0 1rem 0;
+}
+
+.fw-demo-notice {
+    background: var(--fw-green-50);
+    border: 1px solid #BBF7D0;
+    border-left: 4px solid var(--fw-green-600);
+    border-radius: 10px;
+    padding: 0.65rem 1rem;
+    color: #14532D;
+    font-size: 0.83rem;
+    line-height: 1.45;
+    margin: 0.4rem 0 0.9rem 0;
+}
+
+/* Prediction Hero Stat Card */
+.fw-prediction-hero {
+    background: linear-gradient(135deg, #F0FDF4 0%, #FFFFFF 65%);
+    border: 1px solid #BBF7D0;
+    border-left: 5px solid var(--fw-green-700);
+    border-radius: 14px;
+    padding: 1.4rem 1.6rem;
+    box-shadow: 0 2px 10px rgba(20, 83, 45, 0.05);
+    margin-bottom: 1.1rem;
+}
+
+.fw-prediction-tag {
+    font-size: 0.74rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--fw-green-700);
+    margin-bottom: 0.35rem;
+}
+
+.fw-prediction-number {
+    font-size: 2.25rem;
+    font-weight: 700;
+    color: var(--fw-slate-900);
+    line-height: 1.15;
+    margin-bottom: 0.35rem;
+    font-variant-numeric: tabular-nums;
+}
+
+/* Sidebar Styling */
+[data-testid="stSidebar"] {
+    background-color: #FFFFFF;
+    border-right: 1px solid var(--fw-border);
+}
+
+[data-testid="stSidebar"] .block-container {
+    padding-top: 1.1rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+}
+
+.fw-sidebar-brand {
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    padding: 0.35rem 0.25rem 0.95rem 0.25rem;
+    border-bottom: 1px solid var(--fw-border);
+    margin-bottom: 0.85rem;
+}
+
+.fw-brand-mark {
+    width: 38px;
+    height: 38px;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #15803D 0%, #22C55E 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #FFFFFF;
+    font-size: 1.15rem;
+    flex-shrink: 0;
+    box-shadow: 0 3px 8px rgba(21, 128, 61, 0.25);
+}
+
+.fw-sidebar-title {
+    font-size: 1.18rem;
+    font-weight: 700;
+    color: var(--fw-slate-900);
+    line-height: 1.15;
+}
+
+.fw-sidebar-sub {
+    font-size: 0.72rem;
+    color: var(--fw-slate-500);
+    margin-top: 0.1rem;
+}
+
+.fw-nav-section-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+    color: var(--fw-slate-500);
+    margin: 0.65rem 0 0.35rem 0.25rem;
+}
+
+/* Custom sidebar nav active indicator */
+.fw-nav-active {
+    display: flex;
+    align-items: center;
+    gap: 0.55rem;
+    background: var(--fw-green-50);
+    color: var(--fw-green-900);
+    border: 1px solid #BBF7D0;
+    border-left: 4px solid var(--fw-green-700);
+    border-radius: 8px;
+    padding: 0.48rem 0.75rem;
+    font-size: 0.88rem;
+    font-weight: 600;
+    margin-bottom: 0.25rem;
+}
+
+[data-testid="stSidebar"] a[data-testid="stPageLink-NavLink"] {
+    border-radius: 8px;
+    padding: 0.42rem 0.7rem;
+    margin-bottom: 0.15rem;
+    font-size: 0.88rem;
+    color: var(--fw-slate-700);
+    transition: background-color 0.12s ease, color 0.12s ease;
+}
+
+[data-testid="stSidebar"] a[data-testid="stPageLink-NavLink"]:hover {
+    background-color: #F1F5F9;
+    color: var(--fw-slate-900);
+}
+
+/* Clean rounded Streamlit containers */
+[data-testid="stVerticalBlockBorderWrapper"] {
+    background: var(--fw-surface);
+    border-radius: 14px !important;
+    border-color: var(--fw-border) !important;
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+}
+
+/* Button refinement */
+.stButton > button {
+    border-radius: 9px;
+    font-weight: 600;
+    font-size: 0.88rem;
+    padding: 0.45rem 1rem;
+    transition: all 0.15s ease;
+}
+
+.stDownloadButton > button {
+    border-radius: 9px;
+    font-weight: 600;
+    font-size: 0.86rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .block-container {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+    .fw-page-header {
+        padding: 1rem 1.15rem;
+    }
+    .fw-header-meta {
+        align-items: flex-start;
+    }
+    .fw-donation-meta-grid {
+        grid-template-columns: 1fr;
+    }
+}
