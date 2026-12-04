@@ -402,12 +402,8 @@ def validate_donation(
         return False, "Provider name is required."
     if not pickup_location or not pickup_location.strip():
         return False, "Pickup location is required."
-    if not contact_person or not contact_person.strip():
-        return False, "Contact person's name is required."
-    cleaned_mobile = re.sub(r"[\s\-()]+", "", contact_mobile.strip()) if contact_mobile else ""
-    digits_only = re.sub(r"\D", "", cleaned_mobile)
-    if not cleaned_mobile or not re.fullmatch(r"\+?\d{7,15}", cleaned_mobile) or len(digits_only) < 7:
-        return False, "Please enter a valid mobile number (7 to 15 digits, optional leading '+')."
+    
+   
     if not allergen_info or not allergen_info.strip():
         return False, "Please provide allergen information (enter 'None declared' if none)."
     if pickup_deadline <= preparation_dt:
